@@ -192,6 +192,21 @@
     "motion_blur": false,
     "camera_shake": true
   },
+  "visual": {
+    "semilla": 7,
+    "protagonista": "felipacho",
+    "longitud_paso": 1.0,
+    "amplitud_brazos": 1.0,
+    "rebote": 1.0,
+    "expresividad": 1.0,
+    "margen_encuadre": 0.14,
+    "segundos_reaccion": 1.2,
+    "segundos_por_plano": 1.1,
+    "densidad_escenario": 1.0,
+    "peatones": 2,
+    "intensidad_luz": 1.0,
+    "muestras": 16
+  },
   "render": {
     "engine": "BLENDER_EEVEE",
     "resolution_percentage": 100,

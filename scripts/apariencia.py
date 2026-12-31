@@ -49,6 +49,7 @@ def material(color, brillo=0.55):
         nodo = next(n for n in mat.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
         nodo.inputs["Base Color"].default_value = (*color, 1)
         nodo.inputs["Roughness"].default_value = brillo
+        mat.diffuse_color = (*color, 1)  # color en vistas previas rápidas
     return mat
 
 
@@ -239,7 +240,7 @@ def vestir(piezas, frente, lateral, giro_z, camisa, pantalon, piel, rol):
             crear("Franja", "cubo", delante + VERTICAL * i * t_alto * 0.26,
                   (t_ancho * 0.96, t_fondo * 0.12, t_alto * 0.1),
                   AMARILLO, giro_z, torso)
-    else:
+    elif rol == "carnicero":
         crear("Gorro_Base", "cilindro", cima + VERTICAL * alto * 0.12,
               (ancho * 0.85, fondo * 1.7, alto * 0.35), BLANCO, giro_z, cabeza)
         crear("Gorro_Copa", "esfera", cima + VERTICAL * alto * 0.42,

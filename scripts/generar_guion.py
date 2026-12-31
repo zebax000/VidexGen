@@ -25,6 +25,7 @@ GUION_SCHEMA = {
         "idea": {"type": "STRING"},
         "language": {"type": "STRING"},
         "duration_target": {"type": "INTEGER"},
+        "store_name": {"type": "STRING"},
         "scenes": {
             "type": "ARRAY",
             "items": {
@@ -35,7 +36,16 @@ GUION_SCHEMA = {
                     "visual_description": {"type": "STRING"},
                     "character_action": {"type": "STRING"},
                     "camera": {"type": "STRING"},
-                    "sfx": {"type": "STRING", "nullable": True}
+                    "sfx": {"type": "STRING", "nullable": True},
+                    # Opcionales: ayudan a construir el mundo y la actuación.
+                    "location": {"type": "STRING", "enum": [
+                        "calle", "tienda", "casa", "parque"]},
+                    "action": {"type": "STRING", "enum": [
+                        "idle", "caminar", "correr", "entrar", "huir", "mirar",
+                        "senalar", "sorpresa", "miedo", "alegria", "reir",
+                        "enojo", "confusion", "agarrar"]},
+                    "object": {"type": "STRING", "nullable": True, "enum": [
+                        "salchichon", "boton", "caja"]}
                 },
                 "required": [
                     "id", "narration", "visual_description",
@@ -135,6 +145,8 @@ CRITERIOS NARRATIVOS:
 - Los efectos SFX deben ser breves y opcionales; usa null si no hace falta uno.
 - La narración debe sonar natural en español latino, como un narrador de Reels.
 - No escribas diálogos largos ni explicaciones innecesarias.
+- En cada escena indica "location" y "action" con los valores permitidos; usa "object" solo si interviene ese objeto. Cambia de lugar únicamente si la historia lo exige.
+- Si hay una tienda, pon su letrero en "store_name" (máximo 14 letras).
 
 Devuelve únicamente el contenido que cumpla el esquema estructurado solicitado. No añadas Markdown ni explicaciones.
 """.strip()
