@@ -4,7 +4,7 @@ Pipeline automatizado en **Python**, **Blender (EEVEE)**, **edge-tts** y **FFmpe
 
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 VidexGen/
@@ -28,7 +28,7 @@ VidexGen/
 
 ---
 
-## 🛠️ Requisitos Previos (Instalación única)
+## Requisitos Previos (Instalación única)
 
 1. **Programas del sistema** (instalar en Windows desde PowerShell normal):
    ```powershell
@@ -54,7 +54,7 @@ VidexGen/
 
 ---
 
-## 🚀 Cómo usar el sistema (Flujo diario)
+## Cómo usar el sistema (Flujo diario)
 
 Una vez configurado el proyecto, generar videos nuevos toma 3 pasos:
 
