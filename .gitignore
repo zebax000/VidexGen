@@ -1,2 +1,7 @@
+# Archivos pesados y temporales del pipeline
+trabajo/
+salida_videos/
+blender/*.blend1
+recursos/*.mp3
 .venv/
 __pycache__
