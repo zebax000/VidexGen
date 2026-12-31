@@ -1,0 +1,6 @@
+# VIDEXGEN - BANCO DE IDEAS
+
+# Una idea por línea.
+# Las líneas que comienzan con # son ignoradas.
+
+un hombre llamado felipacho descubre que le gustan los salchichones gordos

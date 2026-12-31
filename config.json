@@ -1,0 +1,227 @@
+{
+  "project": {
+    "name": "VidexGen",
+    "version": "1.0.0",
+    "language": "es",
+    "audience": "adolescentes",
+    "visual_style": "roblox_cartoon",
+    "output_directory": "salida_videos"
+  },
+  "video": {
+    "platform": "instagram_reels",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "format": "mp4",
+    "video_codec": "libx264",
+    "audio_codec": "aac",
+    "pixel_format": "yuv420p",
+    "quality": {
+      "preset": "medium",
+      "crf": 18,
+      "audio_bitrate": "192k"
+    },
+    "duration_target": 38,
+    "duration_min": 30,
+    "duration_max": 45,
+    "scenes_min": 10,
+    "scenes_max": 12
+  },
+  "platforms": {
+    "instagram_reels": {
+      "enabled": true,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "tiktok": {
+      "enabled": true,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "youtube_shorts": {
+      "enabled": true,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "separate_exports": false
+  },
+  "creative": {
+    "visual_style": "cartoon_roblox",
+    "character_style": "roblox_r6",
+    "environment_style": "colorido_low_poly",
+    "lighting": "cartoon_bright",
+    "color_palette": "vibrante",
+    "animation_style": "exaggerated",
+    "content": {
+      "language": "español latino",
+      "audience": "adolescentes",
+      "humor": [
+        "absurdo",
+        "roto",
+        "memes",
+        "situaciones inesperadas",
+        "exageraciones",
+        "humor visual"
+      ],
+      "tone": [
+        "divertido",
+        "rápido",
+        "caótico",
+        "intrigante"
+      ],
+      "family_friendly": true,
+      "fictional_content_allowed": true,
+      "story_required": true,
+      "coherent_beginning_and_ending": true
+    }
+  },
+  "script": {
+    "mode": "gemini",
+    "language": "español latino",
+    "ai": {
+    "provider": "google_gemini",
+    "model": "gemini-3.5-flash-lite",
+    "temperature": 0.9,
+    "response_format": "application/json"
+    },
+    "fallback": {
+      "offline_enabled": true,
+      "automatic": false,
+      "use_only_when_requested": true
+    },
+    "structure": {
+      "hook_seconds": 3,
+      "introduction_seconds": 6,
+      "development": true,
+      "unexpected_twist": true,
+      "ending": true,
+      "target_scenes": 11
+    },
+    "requirements": {
+      "strong_opening": true,
+      "no_unnecessary_introduction": true,
+      "continuous_story": true,
+      "consistent_characters": true,
+      "consistent_locations": true,
+      "unexpected_situations": true,
+      "humor_without_losing_context": true,
+      "satisfying_ending": true,
+      "avoid_repetitive_dialogue": true,
+      "avoid_filler_scenes": true,
+      "visual_actions_in_every_scene": true
+    },
+    "validation": {
+      "enabled": true,
+      "require_all_scenes": true,
+      "require_narration": true,
+      "require_visual_description": true,
+      "require_character_action": true,
+      "check_scene_count": true,
+      "check_duration_estimate": true
+    }
+  },
+  "voice": {
+    "enabled": true,
+    "provider": "edge-tts",
+    "voice": "es-CO-SalomeNeural",
+    "fallback_voice": "es-MX-DaliaNeural",
+    "rate": "+20%",
+    "volume": "+0%",
+    "pitch": "+15Hz",
+    "format": "mp3",
+    "sample_rate": 24000
+},
+  "subtitles": {
+    "enabled": true,
+    "format": "ass",
+    "font": "Arial",
+    "font_size": 76,
+    "bold": true,
+    "outline": 5,
+    "shadow": 1,
+    "primary_color": "&H0000FFFF",
+    "secondary_color": "&H00FFFFFF",
+    "outline_color": "&H00000000",
+    "alignment": 5,
+    "margin_left": 80,
+    "margin_right": 80,
+    "margin_vertical": 200,
+    "position_x": 540,
+    "position_y": 1180,
+    "words_per_caption": 3,
+    "minimum_duration": 0.35,
+    "dynamic_emphasis": true
+  },
+  "audio": {
+    "sfx_enabled": true,
+    "music_enabled": true,
+    "music_volume": 0.12,
+    "voice_volume": 1.0,
+    "sfx_volume": 0.75,
+    "max_sfx_per_scene": 1,
+    "ignore_missing_sfx": true,
+    "normalize_audio": true
+  },
+  "sfx": {
+    "directory": "recursos/sfx",
+    "catalog": "recursos/sfx/catalogo.json",
+    "download_missing": false,
+    "require_compatible_license": true,
+    "record_source": true,
+    "record_license": true
+  },
+  "music": {
+    "directory": "recursos/musica",
+    "default_filename": "musica_fondo.mp3",
+    "loop": true,
+    "fade_in": 1.0,
+    "fade_out": 2.0
+  },
+  "animation": {
+    "character_type": "R6",
+    "reuse_base_scene": true,
+    "exaggerated_movements": true,
+    "dynamic_camera": true,
+    "floating_text": true,
+    "floating_icons": true,
+    "transitions": true,
+    "motion_blur": false,
+    "camera_shake": true
+  },
+  "render": {
+    "engine": "BLENDER_EEVEE",
+    "resolution_percentage": 100,
+    "samples": 32,
+    "transparent": false,
+    "output_format": "FFMPEG",
+    "container": "MPEG4",
+    "codec": "H264",
+    "audio_codec": "AAC",
+    "threads_mode": "FIXED",
+    "threads": 0
+  },
+  "paths": {
+    "ideas": "ideas.txt",
+    "scripts": "scripts",
+    "blender_scene": "blender/escena_base.blend",
+    "characters": "blender/personajes",
+    "environments": "blender/escenarios",
+    "animations": "blender/animaciones",
+    "work": "trabajo",
+    "guiones": "trabajo/guiones",
+    "audios": "trabajo/audios",
+    "subtitles": "trabajo/subtitulos",
+    "renders": "trabajo/renders",
+    "clips": "trabajo/clips",
+    "sfx": "recursos/sfx",
+    "music": "recursos/musica",
+    "output": "salida_videos",
+    "reels": "salida_videos/instagram_reels",
+    "tiktok": "salida_videos/tiktok",
+    "shorts": "salida_videos/youtube_shorts"
+  }
+}

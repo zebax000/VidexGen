@@ -1,7 +1,37 @@
-# Archivos pesados y temporales del pipeline
-trabajo/
-salida_videos/
-blender/*.blend1
-recursos/*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
 .venv/
-__pycache__
+venv/
+
+# Blender
+*.blend1
+*.blend2
+*.tmp
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Archivos generados
+trabajo/**
+!trabajo/
+!trabajo/guiones/
+!trabajo/audios/
+!trabajo/subtitulos/
+!trabajo/renders/
+!trabajo/clips/
+
+!trabajo/guiones/.gitkeep
+!trabajo/audios/.gitkeep
+!trabajo/subtitulos/.gitkeep
+!trabajo/renders/.gitkeep
+!trabajo/clips/.gitkeep
+
+# Vídeos finales
+salida_videos/
+
+# Entorno y credenciales
+.env
